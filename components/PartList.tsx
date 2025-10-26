@@ -22,12 +22,12 @@ export default function PartList<T extends BasePart>({ title, options, onSelect,
     }, [options, searchTerm]);
 
     return (
-        <div className="bg-[#1f2833] rounded-xl shadow-lg flex flex-col" style={{ maxHeight }}>
+        <div className="bg-[#1c1a1a] rounded-xl shadow-lg flex flex-col" style={{ maxHeight }}>
             <div className="flex items-center p-4 border-b border-gray-700/50">
                 <button onClick={onClose} className="p-2 rounded-full hover:bg-gray-700 transition-colors mr-4">
                     <ArrowLeft size={24} className="text-gray-300" />
                 </button>
-                <h2 className="text-2xl font-bold text-[#66fcf1]">{title} Seç</h2>
+                <h2 className="text-2xl font-bold text-[#ffffff]">{title} Seç</h2>
             </div>
 
             <div className="p-4 border-b border-gray-700/50">
@@ -36,7 +36,7 @@ export default function PartList<T extends BasePart>({ title, options, onSelect,
                     placeholder="Parça adı ile ara..."
                     value={searchTerm}
                     onChange={(e) => setSearchTerm(e.target.value)}
-                    className="w-full p-3 bg-[#0b0c10] border border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#45a29e] text-white"
+                    className="w-full p-3 bg-[#3a3939] border border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#45a29e] text-white"
                 />
             </div>
 
@@ -45,17 +45,17 @@ export default function PartList<T extends BasePart>({ title, options, onSelect,
                     <div
                         key={part.id}
                         onClick={() => { if (part.stok.durum !== 'out_of_stock') onSelect(part); }}
-                        className={`flex justify-between items-center p-4 bg-[#0b0c10] rounded-lg transition-all ${part.stok.durum === 'out_of_stock' ? 'cursor-not-allowed opacity-40' : 'cursor-pointer hover:ring-2 hover:ring-[#45a29e]'}`}
+                        className={`flex justify-between items-center p-4 bg-[#3a3939] rounded-lg transition-all ${part.stok.durum === 'out_of_stock' ? 'cursor-not-allowed opacity-40' : 'cursor-pointer hover:ring-2 hover:ring-[#45a29e]'}`}
                     >
                         <div>
                             <h4 className="font-semibold text-white">{part.ad}</h4>
-                            {part.stok.durum === 'out_of_stock' && <p className="text-red-500 font-semibold text-sm">Stokta Yok</p>}
+                            {part.stok.durum === 'out_of_stock' && <p className="text-red-950 font-semibold text-sm">Stokta Yok</p>}
                         </div>
-                        <p className="text-lg font-bold text-[#45a29e]">{part.fiyat_try.toLocaleString()} TL</p>
+                        <p className="text-lg font-bold text-[#ffffff]">{part.fiyat_try.toLocaleString()} TL</p>
                     </div>
                 )) : (
                     <div className="text-center py-16 text-gray-400">
-                        <p className="text-lg">Uygun parça bulunamadı.</p>
+                        <p className="text-lg">Aradığınız parça bulunamadı.</p>
                     </div>
                 )}
             </div>

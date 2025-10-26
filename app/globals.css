@@ -2,11 +2,11 @@
 
 /* Define CSS variables and utility classes to ensure colors work without relying on Tailwind tokens */
 :root {
-	--background: #121827;
-	--surface: #1a2233;
-	--primary: #3b82f6;
-	--primary-hover: #2563eb;
-	--accent: #f59e0b;
+	--background: #352e2e;
+	--surface: #1c1a1a;
+	--primary: #b17f6a;
+	--primary-hover: #3a3939;
+	--accent: #ffffff;
 	--text-main: #e5e7eb;
 	--text-secondary: #9ca3af;
 }

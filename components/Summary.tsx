@@ -24,7 +24,7 @@ export default function Summary({selectedParts, onClearAll, compatibility}: Summ
             <div className="mb-4 pb-3 border-b border-gray-700/50 flex items-center justify-between gap-3">
                 <h2 className="text-2xl font-bold flex items-center gap-3 text-text-main">
                     <PackageCheck className="text-primary"/>
-                    Sistem Özeti
+                    Sistem Bilgisi
                 </h2>
                 {onClearAll && (
                     <button
@@ -34,7 +34,7 @@ export default function Summary({selectedParts, onClearAll, compatibility}: Summ
                         className="text-xs sm:text-sm font-semibold bg-primary text-white px-3 py-2 rounded-md hover:bg-primary-hover disabled:opacity-50 disabled:cursor-not-allowed"
                         aria-disabled={!isAnySelected}
                     >
-                        Tümünü Temizle
+                        Hepsini Temizle
                     </button>
                 )}
             </div>

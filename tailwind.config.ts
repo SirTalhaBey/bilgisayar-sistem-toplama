@@ -8,10 +8,10 @@ const config: Config = {
     theme: {
         extend: {
             colors: {
-                'background': '#121827',
-                'surface': '#1a2233',
-                'primary': '#3b82f6',
-                'primary-hover': '#2563eb',
+                'background': '#e6b1a7',
+                'surface': '#973003',
+                'primary': '#bf6547',
+                'primary-hover': '#e6b1a7',
                 'accent': '#f59e0b',
                 'text-main': '#e5e7eb',
                 'text-secondary': '#9ca3af',

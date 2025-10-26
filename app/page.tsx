@@ -158,7 +158,7 @@ export default function BuilderPage() {
     return (
         <main className="container mx-auto px-4 py-8">
             <h1 className="text-4xl font-extrabold mb-6 text-center text-text-main tracking-wider">
-                KENDİN TOPLA
+                PC TOPLA
             </h1>
 
             <div className="flex flex-col lg:flex-row lg:flex-nowrap gap-6 max-w-7xl mx-auto">
@@ -171,9 +171,9 @@ export default function BuilderPage() {
                             onClose={() => setActiveCategoryKey(null)}
                         />
                     ) : (
-                        <div className="bg-[#1f2833] rounded-xl p-8 flex flex-col items-center justify-center min-h-[500px] text-center">
-                            <h2 className="text-3xl font-bold mb-4 text-[#66fcf1]">Sistem Toplamaya Başla</h2>
-                            <p className="text-gray-400">Parçaları seçmek için alt menüyü kullan.</p>
+                        <div className="bg-[#959090] rounded-xl p-8 flex flex-col items-center justify-center min-h-[500px] text-center">
+                            <h2 className="text-3xl font-bold mb-4 text-[#ffffff]">Sistemini kurmaya başla</h2>
+                            <p className="text-gray-600">Sistemini toplamak için alt menüyü kullan.</p>
                         </div>
                     )}
                 </div>

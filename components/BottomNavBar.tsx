@@ -53,7 +53,7 @@ export default function BottomNavBar({
                                 }}
                                 disabled={cat.disabled}
                                 className={`relative flex flex-col items-center justify-center p-3 text-center transition-colors duration-200 rounded-lg flex-shrink-0
-                                    ${isActive ? "bg-green-500 text-white" : "hover:bg-green-100 text-text-secondary"}
+                                    ${isActive ? "bg-stone-600 text-white" : "hover:bg-stone-800 text-text-secondary"}
                                     ${cat.disabled ? "opacity-40 cursor-not-allowed" : ""}
                                 `}
                                 style={{
@@ -63,7 +63,7 @@ export default function BottomNavBar({
                                 {isSelected && (
                                     <CheckCircle2
                                         size={16}
-                                        className="absolute top-1 right-1 text-green-400 bg-surface rounded-full"
+                                        className="absolute top-1 right-1 text-brown-400 bg-surface rounded-full"
                                     />
                                 )}
                                 <cat.IconComponent size={24} />
