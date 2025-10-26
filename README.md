@@ -1,81 +1,104 @@
-# PC Toplama Sihirbazı (Next.js & TypeScript)
+💻 PC Builder Assistant (Next.js + TypeScript)
 
-Bu proje, kullanıcıların sanal olarak bilgisayar bileşenleri seçerek kendi PC'lerini oluşturmalarına olanak tanıyan bir web uygulamasıdır. ITopya'nın "Kendin Topla" özelliğinden ilham alınarak geliştirilmiştir. Uygulama, seçilen parçaların birbiriyle uyumluluğunu kontrol ederek kullanıcıyı yönlendirir ve olası hataları en aza indirir.
+Bu proje, kullanıcıların kendi bilgisayar sistemlerini sanal ortamda oluşturmalarına olanak tanıyan modern bir web uygulamasıdır. Kullanıcılar işlemci, anakart, RAM ve ekran kartı gibi donanım bileşenlerini seçerek kişisel bilgisayar konfigürasyonlarını oluşturabilir. Proje, ITopya’nın “Kendin Topla” özelliğinden esinlenmiştir.
 
-## ✨ Temel Özellikler
+🚀 Genel Özellikler
 
-* **Bileşen Seçimi:** İşlemci, anakart, RAM, ekran kartı gibi farklı kategorilerdeki bilgisayar parçalarını seçme imkanı.
-* **Dinamik Uyumluluk Kontrolü:** Bir parça seçildiğinde (örneğin işlemci), sonraki adımlarda (örneğin anakart) sadece seçilen parçayla uyumlu olan bileşenler listelenir.
-* **Gerçek Zamanlı Fiyat Takibi:** Seçilen parçaların toplam maliyeti anlık olarak hesaplanır ve gösterilir.
-* **Detaylı Veri Tabanı:** Bilgisayar parçaları (CPU, GPU, Anakart, RAM, Kasa, PSU vb.) detaylı özelliklerini içeren JSON dosyaları üzerinden yönetilir.
-* **Modern Arayüz:** Next.js App Router ve Tailwind CSS kullanılarak oluşturulmuş, kullanıcı dostu ve responsive bir tasarım hedeflenmiştir.
+Bileşen Seçimi: İşlemci, anakart, RAM, ekran kartı, kasa, PSU gibi kategorilerden parçalar seçilebilir.
 
-## 🛠️ Kullanılan Teknolojiler
+Akıllı Uyumluluk Kontrolü: Seçilen bir bileşen (örneğin işlemci) diğer kategorilerde yalnızca uyumlu parçaların listelenmesini sağlar.
 
-* **Framework:** Next.js (App Router)
-* **Dil:** TypeScript
-* **Styling:** Tailwind CSS
-* **İkonlar:** lucide-react
-* **Veri Yönetimi:** Statik JSON Dosyaları
+Canlı Fiyat Hesaplama: Seçilen donanımların toplam maliyeti anlık olarak güncellenir ve kullanıcıya gösterilir.
 
-## 🚀 Başlarken
+Zengin Veri Seti: Donanım verileri (CPU, GPU, RAM, vb.) detaylı JSON dosyaları üzerinden yönetilir.
 
-Projeyi kendi bilgisayarınızda çalıştırmak için aşağıdaki adımları izleyin:
+Modern Kullanıcı Arayüzü: Next.js App Router yapısı ve Tailwind CSS ile oluşturulmuş, responsive ve estetik bir tasarıma sahiptir.
 
-1.  **Repoyu Klonlayın:**
-    ```bash
-    git clone [https://github.com/utkuu0/bilgisayar_toplama_sitesi.git](https://github.com/utkuu0/bilgisayar_toplama_sitesi.git)
-    cd bilgisayar_toplama_sitesi
-    ```
+⚙️ Kullanılan Teknolojiler
+Alan	Teknoloji
+Framework	Next.js (App Router)
+Programlama Dili	TypeScript
+Stil	Tailwind CSS
+İkonlar	lucide-react
+Veri Yönetimi	Statik JSON dosyaları
+🧩 Kurulum ve Çalıştırma
 
-2.  **Bağımlılıkları Yükleyin:**
-    ```bash
-    npm install
-    # veya
-    yarn install
-    # veya
-    pnpm install
-    ```
+Projeyi yerel ortamda başlatmak için şu adımları izle:
 
-3.  **Geliştirme Sunucusunu Başlatın:**
-    ```bash
-    npm run dev
-    # veya
-    yarn dev
-    # veya
-    pnpm dev
-    ```
+Depoyu klonla:
 
-4.  Tarayıcınızda `http://localhost:3000` adresini açın.
+git clone https://github.com/SirTalhaBey/bilgisayar-sistem-toplama.git
+cd bilgisayar_toplama_sitesi
 
-## 📁 Proje Yapısı
 
-Proje, Next.js App Router yapısını takip etmektedir:
-├── app/                  # Ana uygulama yönlendirmesi ve sayfalar
-│   ├── globals.css       # Global Tailwind stilleri
-│   ├── layout.tsx        # Ana sayfa layout'u
-│   └── page.tsx          # PC Toplama Sihirbazı'nın ana mantığı
-├── components/           # Yeniden kullanılabilir React bileşenleri
-│   ├── BottomNavBar.tsx  # Alt kategori navigasyon menüsü
-│   ├── PartList.tsx      # Parça seçim listesi
-│   └── Summary.tsx       # Seçilen parçaların özeti
-├── data/                 # Tüm parça bilgilerini içeren JSON dosyaları
-│   ├── index.ts          # JSON verilerini import edip tipleme yapan dosya
-│   └── ... (islemci.json, anakart.json vb.)
-├── public/               # Statik dosyalar (resimler, ikonlar vb.)
-├── types/                # TypeScript tip tanımlamaları
-│   └── parts.ts          # Parça arayüzleri (interface)
-├── tailwind.config.ts    # Tailwind CSS yapılandırma dosyası
-├── tsconfig.json         # TypeScript yapılandırma dosyası
-└── package.json          # Proje bağımlılıkları ve script'ler
+Gerekli bağımlılıkları yükle:
 
-## 📊 Veri Kaynağı
+npm install
+# veya
+yarn install
+# veya
+pnpm install
 
-Uygulamadaki tüm bilgisayar parçası verileri, `data/` klasörü altında bulunan JSON dosyalarından statik olarak çekilmektedir. Her bir JSON dosyası, ilgili parça türünün (CPU, GPU vb.) özelliklerini, fiyatını, stok durumunu ve uyumluluk bilgilerini içerir.
 
-## 💡 Gelecek İyileştirmeler (Fikirler)
+Geliştirme sunucusunu başlat:
 
-* Kullanıcıların topladıkları sistemleri kaydetme/paylaşma özelliği.
-* Daha detaylı filtreleme seçenekleri (marka, fiyat aralığı vb.).
-* Görselleştirmeler (örneğin seçilen kasanın içinin gösterilmesi).
-* Veritabanı entegrasyonu (daha dinamik veri yönetimi için).
+npm run dev
+# veya
+yarn dev
+# veya
+pnpm dev
+
+
+Tarayıcıdan görüntüle:
+http://localhost:3000
+
+📂 Proje Dizini
+
+Proje, Next.js’in App Router mimarisini takip eder:
+
+├── app/
+│   ├── globals.css          # Global Tailwind stilleri
+│   ├── layout.tsx           # Uygulama ana layout dosyası
+│   └── page.tsx             # Ana PC toplama sihirbazı sayfası
+│
+├── components/
+│   ├── BottomNavBar.tsx     # Alt gezinme menüsü
+│   ├── PartList.tsx         # Parça seçimi için liste bileşeni
+│   └── Summary.tsx          # Seçilen bileşenlerin özet görünümü
+│
+├── data/
+│   ├── index.ts             # JSON verilerini içe aktarma ve tip tanımlama
+│   ├── islemci.json         # İşlemci verileri
+│   ├── anakart.json         # Anakart verileri
+│   └── ...                  # Diğer donanım dosyaları
+│
+├── types/
+│   └── parts.ts             # TypeScript arayüzleri
+│
+├── public/                  # Görseller ve statik dosyalar
+├── tailwind.config.ts       # Tailwind yapılandırma dosyası
+├── tsconfig.json            # TypeScript yapılandırma ayarları
+└── package.json             # Bağımlılıklar ve komutlar
+
+📊 Veri Kaynağı
+
+Tüm donanım bilgileri data/ klasörü altında yer alan statik JSON dosyalarından alınır.
+Bu dosyalar şunları içerir:
+
+Ürün adı, marka ve model bilgileri
+
+Teknik özellikler (örneğin çekirdek sayısı, watt değeri, form faktörü)
+
+Fiyat ve stok bilgileri
+
+Uyumluluk kriterleri
+
+💡 Gelecekteki Geliştirmeler
+
+Kullanıcıların kendi sistemlerini kaydedip paylaşabilmesi
+
+Marka ve fiyat filtreleme özellikleri
+
+Seçilen kasanın içinin 3D görselleştirmesi
+
+JSON yerine veritabanı entegrasyonu (ör. PostgreSQL, MongoDB)
